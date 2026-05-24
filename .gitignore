@@ -1,0 +1,10 @@
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.out
+*.o
+.vscode/
+.idea/
+cmake-build-debug/
+*.db
